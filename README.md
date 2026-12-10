@@ -10,3 +10,5 @@ For this project, I created a portfolio website for myself using React and Tailw
 
 The choice to use React and TypeScript was to make the flow as seamless as possible. Tailwind was a choice to make the styling much more cohesive than managing seperate stylesheets. All together it works better for the minimalist, fluid look I was going for.
 I considered using the typical React Router for the navbar, but came across TanStack and decided to go with it due to the overall better type safety which went along well with TypeScript. It was a far better experience to learn and use, as well.
+
+I really liked how the gallery layout, minimalist hero homepage, and contact form came out. The navigation is seamless and I'm very happy with it. One thing I want to further improve is the image rendering speeds on the gallery, I would like for it to be a bit snappier when you land on the page.
