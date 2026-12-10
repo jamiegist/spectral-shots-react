@@ -10,8 +10,7 @@ function ShopButton() {
       href="https://spectral-shots.framer.art" 
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-block px-6 py-3 bg-white text-black font-medium rounded-full shadow-lg hover:bg-neutral-200 transition-colors"
-    >
+className="inline-block px-6 py-3 bg-neutral-400 text-black font-medium rounded-full hover:bg-neutral-200 transition-colors">
       shop prints
     </a>
   );
